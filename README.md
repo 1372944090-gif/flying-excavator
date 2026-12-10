@@ -1,26 +1,26 @@
 # Flying Excavator
 
-An open-source RC excavator that flies.
+An open-source RC machine that drives on the ground, grabs with a manipulator, and flies as a quadcopter.
 
-**Status:** Prototype. Hovers for a few seconds, still tuning.  
-**Hardware:** CERN-OHL-S-2.0  
-**Firmware:** License TBD (will be MIT or GPL-3.0)  
-**Docs:** CC BY-SA 4.0  
+**Status:** Early prototype — brief hover tests passed, multi-mode control tuning in progress.
+**Hardware:** CERN-OHL-S-2.0
+**Firmware:** MIT
+**Docs:** CC BY-SA 4.0
 
-## What will be open-sourced
-- Schematics and PCB source files
-- Bill of materials (BOM)
-- Firmware source
-- 3D printable mechanical files
-- Assembly documentation
+## Links
+- Build log: [https://www.hackster.io/dashboard/projects](https://www.hackster.io/dashboard/projects)
+- Email list: [https://cheng-jin-fan-zhou.kit.com/53d28c2ca9](https://cheng-jin-fan-zhou.kit.com/53d28c2ca9)
+
+## Repository status
+- Uploaded: README, project links
+- In progress: schematics and PCB source files, BOM, firmware source, 3D printable mechanical files, assembly documentation
 
 ## What will NOT be open-sourced
 - Brand name and logo
 - Production tooling and supplier pricing
-
-## Links
-- Build log: [Hackaday]
-- Email list: [https://cheng-jin-fan-zhou.kit.com/53d28c2ca9]
+- Commercial kit assembly and support
 
 ## ⚠️ Prototype warning
-This is an early prototype. Not a toy. Flying parts can cause injury. Build and fly at your own risk.
+This is an early prototype, not a toy. Flying parts can cause injury — keep a safe distance and wear eye protection.
+
+Issues and pull requests are welcome.
