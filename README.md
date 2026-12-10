@@ -9,7 +9,8 @@ An open-source RC machine that drives on the ground, grabs with a manipulator, a
 
 ## Links
 - Build log: [https://www.hackster.io/dashboard/projects](https://www.hackster.io/dashboard/projects)
-- Email list: [https://cheng-jin-fan-zhou.kit.com/53d28c2ca9](https://cheng-jin-fan-zhou.kit.com/53d28c2ca9)
+- Updates and release notes: [Subscribe by email](https://cheng-jin-fan-zhou.kit.com/53d28c2ca9)
+- Contact:[loveez111@outlook.com]
 
 ## Repository status
 - Uploaded: README, project links
