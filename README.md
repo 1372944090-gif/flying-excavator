@@ -25,3 +25,6 @@ An open-source RC machine that drives on the ground, grabs with a manipulator, a
 This is an early prototype, not a toy. Flying parts can cause injury — keep a safe distance and wear eye protection.
 
 Issues and pull requests are welcome.
+
+<img width="1047" height="886" alt="5511e8eecf5d25ce0a4865920866a177" src="https://github.com/user-attachments/assets/60f464ee-9d8d-4661-8339-ae8ca47059be" />
+- An open-source 3D-printed flying excavator (Rover + Gripper + Drone). Currently in prototype phase.
