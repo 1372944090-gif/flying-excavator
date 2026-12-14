@@ -1,1 +1,20 @@
+OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
 
+# Large local files / build outputs
+*.bin
+*.hex
+*.elf
+*.map
+build/
+dist/
+
+# Private / secrets
+.env
+*.key
+*.pem
+credentials.*
+private/
+supplier_pricing/
