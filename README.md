@@ -8,7 +8,8 @@ An open-source RC machine that drives on the ground, grabs with a manipulator, a
 **Docs:** CC BY-SA 4.0
 
 ## Links
-- Build log: [https://www.hackster.io/dashboard/projects](https://www.hackster.io/dashboard/projects)
+- Build log: 	• Hackaday：https://hackaday.io/project/207710-flying-excavator-open-source-multi-modal-robot
+	• Hackster：https://www.hackster.io/xie2/flying-excavator-the-ultimate-open-source-lazy-assistant-6cf5d9
 - Updates and release notes: [Subscribe by email](https://cheng-jin-fan-zhou.kit.com/53d28c2ca9)
 - Contact:[loveez111@outlook.com]
 
