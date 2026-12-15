@@ -1,4 +1,4 @@
-# 3D‑Printable Parts List
+ 3D‑Printable Parts List
 | STL File | Purpose | Material |
 |---|---|---|
 | frame_spacer.stl | Flight‑controller standoff spacer | PLA |
