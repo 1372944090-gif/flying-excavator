@@ -1,0 +1,17 @@
+Item,PartName,Spec,Quantity,Remark
+1,Quadrotor X‑Frame,Carbon fiber frame,1,Main flight frame
+2,Manipulator Upper Arm,3D‑Print PETG,1,
+3,Manipulator Lower Arm,3D‑Print PETG,1,
+4,Claw Left Finger,3D‑Print PETG,1,
+5,Claw Right Finger,3D‑Print PETG,1,
+6,Servo Mount Bracket,3D‑Print PETG,3,for 3 servos
+7,Landing Foot Pad,3D‑Print PETG,4,
+8,Hobby Servo,SG90,3,Shoulder / Elbow / Claw
+9,M3 Screw,M3x6,12,
+10,M3 Screw,M3x8,8,
+11,M3 Nut,M3,20,
+12,M2 Screw,M2x6,10,for servo horn
+13,M2 Nut,M2,10,
+14,Steel pin,2mm diameter,6,revolute joint pin
+15,Spacer standoff,M3‑20mm,4,Flight controller mount
+16,Shock absorber rubber,Small,4,Flight controller damping
