@@ -1,0 +1,11 @@
+Mechanical Assembly Pre‑Flight Checklist
+- [ ] All frame screws are tightened
+- [ ] All 3D‑printed joints rotate freely, no binding
+- [ ] Servos mounted securely in brackets
+- [ ] Steel joint pins installed and retained
+- [ ] Servo cable routed away from propeller zone
+- [ ] CG is within acceptable range near flight‑controller
+- [ ] Landing gear height higher than fully extended manipulator claw
+- [ ] `servo_test.ino` passed: all joints move full range without block
+- [ ] No loose small hardware that could fall in flight
+- [ ] Flight controller rubber dampers installed
