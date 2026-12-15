@@ -1,4 +1,4 @@
-```
+
 Flying Excavator — Open‑Source Multi‑Modal Robot
 
 A 3D‑printed RC machine that drives on wheels, grabs objects with a robotic arm, and flies like a quadcopter. Built from scratch — no ready‑made reference designs.
@@ -28,7 +28,7 @@ Crash‑friendly design: if it breaks, 3D‑print a new frame and swap low‑cos
 - **Phase 4**: Full schematics & advanced CoG compensation firmware
 
 📂 **Project Repository Structure**
-```
+
 
 flying‑excavator
 ├── .github                     # GitHub CI workflows & issue templates
@@ -85,4 +85,4 @@ Broader team work: multi‑modal aerial robots, formation demos, and future aeri
 
 ⚠️ **Disclaimer**
 Early prototype. **Not a children’s toy**. Flying parts can cause injury. Build and fly at your own risk.
-```
+
