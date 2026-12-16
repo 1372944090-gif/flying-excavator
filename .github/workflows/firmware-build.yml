@@ -1,0 +1,20 @@
+name: Build Firmware
+on:
+  push:
+    paths:
+      - 'firmware/**'
+  pull_request:
+    paths:
+      - 'firmware/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Notice
+        run: |
+          echo "Keil MDK build is not available on standard GitHub runners."
+          echo "You can replace this step with an ARM GCC build script or a self-hosted runner with Keil."
