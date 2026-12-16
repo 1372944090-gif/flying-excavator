@@ -1,20 +1,88 @@
-OS / Editor
-.DS_Store
+# =============================================
+# General
+# =============================================
+*.DS_Store
 Thumbs.db
+*.log
+*.tmp
+*.bak
 *.swp
+*.swo
+*~
 
-# Large local files / build outputs
-*.bin
-*.hex
+# =============================================
+# Keil MDK - STM32 firmware
+# =============================================
+*.uvgui*
+*.uvoptx
+*.uvprojx.bak
+*.lst
+*.o
+*.d
+*.axf
 *.elf
+*.hex
+*.bin
+*.crf
+*.htm
+*.sct
+*.dep
 *.map
-build/
-dist/
+JLinkLog.txt
+JLinkSettings.ini
 
-# Private / secrets
-.env
-*.key
-*.pem
-credentials.*
-private/
-supplier_pricing/
+# =============================================
+# STM32CubeMX
+# =============================================
+.ioc.bak
+cubemx/
+MX/
+
+# =============================================
+# Python (tools scripts)
+# =============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.csv
+*.txt
+
+# =============================================
+# Mechanical / CAD / 3D Print
+# =============================================
+*.f3d.bak
+*.step.bak
+*.stp.bak
+*.stl.bak
+*.igs
+*.iges
+*.prt
+*.sldprt
+*.sldasm
+*.slddrw
+*.gcode
+*.3mf
+*.obj
+*.blend1
+render_tmp/
+export/
+
+# =============================================
+# IDE
+# =============================================
+.idea/
+.vscode/
+*.suo
+*.user
+*.user.dsp
+*.user.dsw
+
+# =============================================
+# Local config & private
+# =============================================
+local_config.h
+private_notes.md
